@@ -1,0 +1,11 @@
+--15:05:37--  http://joachim-breitner.de/avatars/avatar_64.png
+           => `avatar_64.png'
+Resolving joachim-breitner.de... done.
+Connecting to joachim-breitner.de[83.133.81.20]:80... connected.
+HTTP request sent, awaiting response... 200 OK
+Length: 9,752 [image/png]
+
+    0K .........                                             100%   29.76 KB/s
+
+15:05:38 (29.76 KB/s) - `avatar_64.png' saved [9752/9752]
+
