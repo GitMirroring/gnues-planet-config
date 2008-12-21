@@ -61,7 +61,7 @@ hiddenfeedstext2 = Tienes entradas ocultas.
 showalltext = Mostrar todo
 subscriptionstext = Subscripciones
 feedtext = feed
-otherplanettext = Planet I18N
+otherplanettext = Planetarium
 
 # Do not change config values below here, just skip to the feeds
 # Do not change config values below here, just skip to the feeds
