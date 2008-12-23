@@ -72,7 +72,7 @@ owner_email = planet@debian.org
 search = false
 # new_feed_items: Number of items to take from new feeds
 # log_level: One of DEBUG, INFO, WARNING, ERROR or CRITICAL
-new_feed_items = 1
+new_feed_items = 5
 log_level = DEBUG
 spider_threads = 15
 
