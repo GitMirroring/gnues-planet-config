@@ -140,12 +140,17 @@ name = Jos&eacute; Luis Redrejo
 [http://soleup.eup.uva.es/mario/rss/atom/1]
 name = Mario Izquierdo
 
+[http://blogs.lug.fi.uba.ar/marga/?tempskin=_rss2&cat=31]
+name = Margarita Manterola
+face = marga.png
+facewidth = 65
+faceheight = 103
+
 [http://howtorecognise.mine.nu/feeds/categories/9-Planeta-Debian.rss]
 name = Mart&iacute;n Ferrari
 face = tincho.png
 facewidth = 100
 faceheight = 100
-
 
 [http://www.miriamruiz.es/weblog/?cat=6&feed=rss2]
 name = Miriam Ruiz
