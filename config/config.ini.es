@@ -161,5 +161,11 @@ facewidth = 95
 [http://criptonita.com/~nacho/blog/wp-rss2.php?cat=15]
 name = Nacho Barrientos Arias
 
+[http://churropolis.org/?feed=rss2&cat=9]
+name = Ren&eacute; Mayorga
+face = rmayorga.png
+facewidth = 90
+faceheight = 102
+
 [http://www.nul-unu.com/blogs/elucubrando/categorias/software-libre/debian/feed]
 name = Rodrigo Gallardo
