@@ -137,6 +137,12 @@ faceheight = 98
 [http://www.itais.net/feed/atom/]
 name = Jos&eacute; Luis Redrejo
 
+[http://www.lucianobello.com.ar/category/geek/debian/planeta/feed/]
+name = Luciano Bello
+face = lucianobello.png
+facewidth = 65
+faceheight = 70
+
 [http://soleup.eup.uva.es/mario/rss/atom/1]
 name = Mario Izquierdo
 
