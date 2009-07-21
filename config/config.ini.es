@@ -137,7 +137,7 @@ faceheight = 98
 [http://www.itais.net/feed/atom/]
 name = Jos&eacute; Luis Redrejo
 
-[http://www.perezmeyer.blogspot.com/feeds/posts/default/-/español/planetdebian-es]
+[http://www.perezmeyer.blogspot.com/feeds/posts/default/-/planetdebian-es]
 name = Lisandro Dami&aacute;n Nicanor P&eacute;rez Meyer
 face = lisandropm.png
 facewidth = 100
