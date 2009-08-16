@@ -181,3 +181,9 @@ faceheight = 102
 
 [http://www.nul-unu.com/blogs/elucubrando/categorias/software-libre/debian/feed]
 name = Rodrigo Gallardo
+
+[http://lavaramano.livejournal.com/data/rss?tag=debian-es]
+name = Mauro Lizaur 
+face = mauro.png
+facewidth = 79
+faceheight = 100
