@@ -138,7 +138,7 @@ faceheight = 98
 name = Jos&eacute; Luis Redrejo
 
 [http://ghostbar.ath.cx/tag/planeta-debian/]
-name = Jose; Luis Rivas
+name = Jos&eacute; Luis Rivas
 
 [http://www.perezmeyer.blogspot.com/feeds/posts/default/-/planetdebian-es]
 name = Lisandro Dami&aacute;n Nicanor P&eacute;rez Meyer
