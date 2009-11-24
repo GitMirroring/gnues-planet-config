@@ -190,3 +190,9 @@ name = Mauro Lizaur
 face = mauro.png
 facewidth = 79
 faceheight = 100
+
+[http://billy.com.mx/category/debian/feed/]
+name = William Vera 
+face = william.png
+facewidth = 85
+faceheight = 95
