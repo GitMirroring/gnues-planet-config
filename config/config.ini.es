@@ -124,6 +124,9 @@ name = Alejandro R&iacute;os P.
 
 [http://ekaia.org/blog/?cat=9&feed=rss2]
 name = Ana Beatriz Guerrero Lopez
+face = ana.png
+facewidth = 90
+faceheight = 88
 
 [http://feeds.feedburner.com/k-rolus]
 name = Carlos Galisteo
