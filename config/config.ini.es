@@ -131,6 +131,9 @@ faceheight = 88
 [http://feeds.feedburner.com/k-rolus]
 name = Carlos Galisteo
 
+[http://blog.fcestrada.com/category/spanish/planetadebian/]
+name = Fernando C. Estrada
+
 [http://blog.bureado.com.ve/?feed=rss2&cat=13]
 name = Jos&eacute; Parrella
 face = bureado.png
