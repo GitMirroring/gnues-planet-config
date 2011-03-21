@@ -122,7 +122,7 @@ future_dates = ignore_date
 [http://alerios.blogspot.com/atom.xml]
 name = Alejandro R&iacute;os P.
 
-[http://ekaia.org/blog/?cat=9&feed=rss2]
+[http://ekaia.org/blog/category/spanish/debian-spanish/feed/]
 name = Ana Beatriz Guerrero Lopez
 face = ana.png
 facewidth = 90
