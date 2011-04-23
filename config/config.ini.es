@@ -179,7 +179,7 @@ face = miry.png
 faceheight = 95
 facewidth = 95
 
-[http://criptonita.com/~nacho/blog/wp-rss2.php?cat=15]
+[http://criptonita.com/~nacho/blog/category/spanish/feed/]
 name = Nacho Barrientos Arias
 
 [http://churropolis.org/?feed=rss2&cat=9]
