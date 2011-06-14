@@ -1,0 +1,235 @@
+# Planet configuration file
+
+# The following rules apply for a new language planet:
+#
+# * The feeds contain the same content as one would put on planet.debian.org,
+#   ie. mostly Debian related / from people involved in Debian
+#
+# * The feeds provide an own category with only the language for this planet.
+#
+# * At least 10 feeds have to be there before a new language gets added.
+#
+# * Language planets will appear as planet.debian.org/$LANGUAGE,
+#   where $LANGUAGE will be the two-letter code for it.
+
+
+# Little documentation for multi-language planet:
+
+# In the following, above "Do not change", replace $LANGUAGE with the
+# name of your language, $2LETTERCODE with the 2 letter iso code.
+# For example, a german planet would use Deutsch and DE.
+# Feel free to edit the other values as shown.
+# Please do not touch the config values below "Do not change", just
+# skip to the feed list.
+
+# When you are done, send this file to planet@debian.org and ask for the
+# addition of the new language planet. Do NOT just commit it, it won't get
+# picked up by the scripts.
+
+# After the new language is activated, feel free to edit this file following
+# the normal rules for all planet config.ini files.
+
+# Hint: You can use hackergotchis the same way as on main planet. But it is
+# *one* central storage for hackergotchis, not one per different language.
+
+
+# Every planet needs a [Planet] section
+[Planet]
+# name: Your planet's name.
+name = Planet Debian Derivatives
+# link: Link to the main planet page
+link = http://planet.debian.org/deriv/
+
+# output_dir: Directory to place output files. Add your 2letter Language code
+output_dir = www/deriv
+# date_format: strftime format for the default 'date' template variable
+date_format = %d %B, %Y %I:%M%p
+# new_date_format: strftime format for the 'new_date' template variable
+new_date_format = %B %d, %Y
+# cache_directory: Where cached feeds are stored. Add your 2letter Language code
+cache_directory = cache-deriv
+
+# Translate the following to your language. Do not change the names, just the
+# text after the =
+syndicationtext = A complete feed is available in any of your favourite syndication formats linked by the buttons below.
+searchtext = Search
+lastupdatetext = Last updated:
+utctext = All times are UTC.
+contacttext = Contact:
+hiddenfeedstext = Hidden Feeds
+hiddenfeedstext2 = You currently have hidden entries.
+showalltext = Show all
+subscriptionstext = Subscriptions
+feedtext = feed
+otherplanettext = Planetarium
+
+
+# Do not change config values below here, just skip to the feeds
+# Do not change config values below here, just skip to the feeds
+owner_name = Debian Planet Maintainers
+owner_email = planet@debian.org
+
+# Currently no search for Language planets
+search = false
+# new_feed_items: Number of items to take from new feeds
+# log_level: One of DEBUG, INFO, WARNING, ERROR or CRITICAL
+new_feed_items = 1
+log_level = DEBUG
+spider_threads = 15
+
+# template_files: Space-separated list of output template files
+template_files = templates/index.html.dj templates/atom.xml.dj templates/rss20.xml.dj templates/rss10.xml.dj templates/opml.xml.dj templates/foafroll.xml.dj
+
+# The following provide defaults for each template:
+# items_per_page: How many items to put on each page
+# days_per_page: How many complete days of posts to put on each page
+#                This is the absolute, hard limit (over the item limit)
+# encoding: output encoding for the file, Python 2.3+ users can use the
+#           special "xml" value to output ASCII with XML character references
+# locale: locale to use for (e.g.) strings in dates, default is taken from your
+#         system
+items_per_page = 60
+days_per_page = 0
+encoding = utf-8
+# locale = C
+
+[templates/index.html.dj]
+date_format = %I:%M%P
+
+
+# Options placed in the [DEFAULT] section provide defaults for the feed
+# sections.  Placing a default here means you only need to override the
+# special cases later.
+[DEFAULT]
+# Hackergotchi default size.
+# If we want to put a face alongside a feed, and it's this size, we
+# can omit these variables.
+facewidth = 65
+faceheight = 85
+future_dates = ignore_date
+
+
+############################## FEEDS ##############################
+#
+#                      DO    NOT    EDIT
+#
+# This section is generated from the Debian derivatives census:
+# http://wiki.debian.org/Derivatives/Census
+# http://wiki.debian.org/Derivatives/Integration
+#
+###################################################################
+
+[http://aptosid.com/index.php?module=News&func=view&theme=rss]
+name = aptosid
+face = deriv/Aptosid
+facewidth = 100
+faceheight = 30
+
+[http://bayanihan.gov.ph/index.php?format=feed&type=rss]
+name = Bayanihan Linux
+face = deriv/Bayanihan
+facewidth = 100
+faceheight = 100
+
+[http://www.lis-blog.com/feed/]
+name = CoreBiz
+face = deriv/CoreBiz
+facewidth = 100
+faceheight = 37
+
+[http://crunchbanglinux.org/blog/feed/]
+name = CrunchBang
+face = deriv/Crunchbang
+facewidth = 48
+faceheight = 48
+
+[http://corenominal.org/feed/]
+name = CrunchBang developers
+face = deriv/Crunchbang
+facewidth = 48
+faceheight = 48
+
+[http://www.linux.codehelp.co.uk/serendipity/index.php?/feeds/index.rss2]
+name = Emdebian developers
+face = deriv/Emdebian
+facewidth = 100
+faceheight = 19
+
+[http://tux-a-solta.blogspot.com/feeds/posts/default]
+name = Epidemic-Linux developers
+face = deriv/Epidemic-Linux
+facewidth = 91
+faceheight = 86
+
+[http://rweu.blogspot.com/feeds/posts/default]
+name = Epidemic-Linux developers
+face = deriv/Epidemic-Linux
+facewidth = 91
+faceheight = 86
+
+[http://blog.finnix.org/feed/]
+name = Finnix
+face = deriv/Finnix
+facewidth = 100
+faceheight = 29
+
+[http://blog.grml.org/feeds/index.rss2]
+name = Grml
+face = deriv/Grml
+facewidth = 100
+faceheight = 47
+
+[http://planet.grml.org/rss20.xml]
+name = Grml developers
+face = deriv/Grml
+facewidth = 100
+faceheight = 47
+
+[http://blog.linuxmint.com/?feed=rss2]
+name = LMDE
+
+[http://maemo.org/news/planet-maemo/rss.xml]
+name = Maemo developers
+face = deriv/Maemo
+facewidth = 100
+faceheight = 12
+
+[http://blog.serviceplatform.org/atom.xml]
+name = SPACEflight
+face = deriv/SPACEflight
+facewidth = 100
+faceheight = 35
+
+[https://tails.boum.org/news/index.en.rss]
+name = Tails
+face = deriv/Tails
+facewidth = 96
+faceheight = 96
+
+[http://ubuntu-news.org/feed/]
+name = Ubuntu
+face = deriv/Ubuntu
+facewidth = 100
+faceheight = 22
+
+[http://planet.ubuntu.com/rss20.xml]
+name = Ubuntu developers
+face = deriv/Ubuntu
+facewidth = 100
+faceheight = 22
+
+[http://www.punknix.com/node/feed]
+name = Voyage Linux developers
+face = deriv/VoyageLinux
+facewidth = 100
+faceheight = 47
+
+[http://www.vyatta.org/blog/feed]
+name = Vyatta
+face = deriv/Vyatta
+facewidth = 100
+faceheight = 23
+
+[http://semplicedev.posterous.com/rss.xml]
+name = Semplice
+
