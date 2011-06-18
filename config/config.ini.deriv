@@ -232,4 +232,7 @@ faceheight = 23
 
 [http://semplicedev.posterous.com/rss.xml]
 name = Semplice
+face = deriv/semplice
+facewidth = 100
+faceheight = 100
 
