@@ -185,6 +185,12 @@ face = deriv/Grml
 facewidth = 100
 faceheight = 47
 
+[http://knopper.net/news.rss]
+name = KNOPPIX
+face = deriv/Knoppix
+facewidth = 95
+faceheight = 100
+
 [http://blog.linuxmint.com/?feed=rss2]
 name = LMDE
 
