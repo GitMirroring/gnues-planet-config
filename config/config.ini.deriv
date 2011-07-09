@@ -200,7 +200,7 @@ face = deriv/Maemo
 facewidth = 100
 faceheight = 12
 
-[http://blog.serviceplatform.org/atom.xml]
+[http://blog.serviceplatform.org/light/atom.xml]
 name = SPACEflight
 face = deriv/SPACEflight
 facewidth = 100
