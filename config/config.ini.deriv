@@ -212,7 +212,7 @@ face = deriv/Tails
 facewidth = 96
 faceheight = 96
 
-[http://ubuntu-news.org/feed/]
+[http://fridge.ubuntu.com/feed/]
 name = Ubuntu
 face = deriv/Ubuntu
 facewidth = 100
