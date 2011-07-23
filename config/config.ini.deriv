@@ -149,6 +149,12 @@ face = deriv/Crunchbang
 facewidth = 48
 faceheight = 48
 
+[http://blog.doudoulinux.org/feed/atom]
+name = DoudouLinux
+face = deriv/DoudouLinux
+facewidth = 100
+faceheight = 48
+
 [http://www.linux.codehelp.co.uk/serendipity/index.php?/feeds/index.rss2]
 name = Emdebian developers
 face = deriv/Emdebian
