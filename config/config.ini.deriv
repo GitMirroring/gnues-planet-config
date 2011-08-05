@@ -200,6 +200,10 @@ faceheight = 100
 [http://blog.linuxmint.com/?feed=rss2]
 name = LMDE
 
+[http://www.facebook.com/feeds/page.php?id=169869673046109&format=atom10]
+name = LinuxAdvanced
+face = deriv/LinuxAdvanced
+
 [http://maemo.org/news/planet-maemo/rss.xml]
 name = Maemo developers
 face = deriv/Maemo
