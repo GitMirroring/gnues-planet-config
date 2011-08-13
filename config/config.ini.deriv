@@ -234,6 +234,12 @@ face = deriv/Ubuntu
 facewidth = 100
 faceheight = 22
 
+[http://vanillux.org/feed/]
+name = Vanillux
+face = deriv/Vanillux
+facewidth = 100
+faceheight = 29
+
 [http://www.punknix.com/node/feed]
 name = Voyage Linux developers
 face = deriv/VoyageLinux
