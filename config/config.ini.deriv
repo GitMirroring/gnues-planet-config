@@ -125,12 +125,11 @@ face = deriv/Aptosid
 facewidth = 100
 faceheight = 30
 
-# Disabled until they fix their nameserver
-#[http://bayanihan.gov.ph/index.php?format=feed&type=rss]
-#name = Bayanihan Linux
-#face = deriv/Bayanihan
-#facewidth = 100
-#faceheight = 100
+[http://bayanihan.gov.ph/index.php?format=feed&type=rss]
+name = Bayanihan Linux
+face = deriv/Bayanihan
+facewidth = 100
+faceheight = 100
 
 [http://www.lis-blog.com/feed/]
 name = CoreBiz
