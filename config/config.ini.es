@@ -197,6 +197,10 @@ face = mauro.png
 facewidth = 79
 faceheight = 100
 
+[http://elchipote.wordpress.com/category/planetdebian/feed/atom/]
+name = Norman Garc&iacute;a
+face = n0rman.png 
+
 [http://billy.com.mx/category/debian/feed/]
 name = William Vera 
 face = william.png
