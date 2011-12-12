@@ -197,7 +197,7 @@ face = mauro.png
 facewidth = 79
 faceheight = 100
 
-[http://elchipote.wordpress.com/category/planetdebian/feed/atom/]
+[http://elchipote.wordpress.com/category/planetadebian/feed/atom/]
 name = Norman Garc&iacute;a
 face = n0rman.png 
 
