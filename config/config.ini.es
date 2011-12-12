@@ -173,6 +173,12 @@ face = tincho.png
 facewidth = 100
 faceheight = 100
 
+[http://lavaramano.livejournal.com/data/rss?tag=debian-es]
+name = Mauro Lizaur 
+face = mauro.png
+facewidth = 79
+faceheight = 100
+
 [http://www.miriamruiz.es/weblog/?cat=6&feed=rss2]
 name = Miriam Ruiz
 face = miry.png
@@ -182,6 +188,11 @@ facewidth = 95
 [http://criptonita.com/~nacho/blog/category/spanish/feed/]
 name = Nacho Barrientos Arias
 
+[http://elchipote.wordpress.com/category/planetadebian/feed/atom/]
+name = Norman Garc&iacute;a
+face = n0rman.png 
+
+
 [http://churropolis.org/?feed=rss2&cat=9]
 name = Ren&eacute; Mayorga
 face = rmayorga.png
@@ -190,16 +201,6 @@ faceheight = 102
 
 [http://www.nul-unu.com/blogs/elucubrando/categorias/software-libre/debian/feed]
 name = Rodrigo Gallardo
-
-[http://lavaramano.livejournal.com/data/rss?tag=debian-es]
-name = Mauro Lizaur 
-face = mauro.png
-facewidth = 79
-faceheight = 100
-
-[http://elchipote.wordpress.com/category/planetadebian/feed/atom/]
-name = Norman Garc&iacute;a
-face = n0rman.png 
 
 [http://billy.com.mx/category/debian/feed/]
 name = William Vera 
