@@ -134,11 +134,12 @@ name = Carlos Galisteo
 [http://blog.fcestrada.com/category/spanish/planetadebian/feed/]
 name = Fernando C Estrada
 
-[http://blog.bureado.com.ve/?feed=rss2&cat=13]
-name = Jos&eacute; Parrella
-face = bureado.png
-facewidth = 80
-faceheight = 98
+# 2011-12-14 - joerg - NXDOMAIN
+# [http://blog.bureado.com.ve/?feed=rss2&cat=13]
+# name = Jos&eacute; Parrella
+# face = bureado.png
+# facewidth = 80
+# faceheight = 98
 
 [http://www.itais.net/feed/atom/]
 name = Jos&eacute; Luis Redrejo
@@ -161,11 +162,12 @@ faceheight = 70
 [http://soleup.eup.uva.es/mario/rss/atom/1]
 name = Mario Izquierdo
 
-[http://blogs.lug.fi.uba.ar/marga/?tempskin=_rss2&cat=31]
-name = Margarita Manterola
-face = marga.png
-facewidth = 65
-faceheight = 103
+# 2011-12-14 - joerg - NXDOMAIN
+# [http://blogs.lug.fi.uba.ar/marga/?tempskin=_rss2&cat=31]
+# name = Margarita Manterola
+# face = marga.png
+# facewidth = 65
+# faceheight = 103
 
 [http://howtorecognise.mine.nu/feeds/categories/9-Planeta-Debian.rss]
 name = Mart&iacute;n Ferrari
