@@ -119,6 +119,12 @@ future_dates = ignore_date
 #
 ###################################################################
 
+[http://labs.alienvault.com/labs/index.php/feed/]
+name = AlienVault OSSIM
+face = deriv/AlienVault-OSSIM
+facewidth = 100
+faceheight = 19
+
 [http://aptosid.com/index.php?module=News&func=view&theme=rss]
 name = aptosid
 face = deriv/Aptosid
@@ -135,13 +141,13 @@ faceheight = 100
 name = Blankon developers
 face = deriv/BlankOn
 facewidth = 100
-faceheight = 30
+faceheight = 17
 
 [http://blankonlinux.blogspot.com/feeds/posts/default]
 name = Blankon developers
 face = deriv/BlankOn
 facewidth = 100
-faceheight = 30
+faceheight = 17
 
 [http://www.lis-blog.com/feed/]
 name = CoreBiz
@@ -262,7 +268,7 @@ faceheight = 29
 name = Voyage Linux developers
 face = deriv/VoyageLinux
 facewidth = 100
-faceheight = 47
+faceheight = 31
 
 [http://www.vyatta.org/blog/feed]
 name = Vyatta
