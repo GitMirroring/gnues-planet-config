@@ -282,3 +282,9 @@ face = deriv/semplice
 facewidth = 100
 faceheight = 100
 
+[http://news.siduction.org/feed/]
+name = siduction
+face = deriv/siduction
+facewidth = 100
+faceheight = 25
+
