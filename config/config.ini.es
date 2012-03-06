@@ -147,6 +147,12 @@ name = Jos&eacute; Luis Redrejo
 [http://ghostbar.ath.cx/tag/planeta-debian/feed/atom/]
 name = Jos&eacute; Luis Rivas
 
+[http://luisuribe.wordpress.com/category/debian/feed/]
+name = Luis Uribe
+face = luisuribe.png
+facewidth = 65
+faceheight = 84
+
 [http://www.perezmeyer.blogspot.com/feeds/posts/default/-/planetdebian-es?alt=rss]
 name = Lisandro Dami&aacute;n Nicanor P&eacute;rez Meyer
 face = lisandropm.png
