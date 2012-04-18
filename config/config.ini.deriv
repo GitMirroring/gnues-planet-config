@@ -123,7 +123,7 @@ future_dates = ignore_date
 name = AlienVault OSSIM
 face = deriv/AlienVault-OSSIM
 facewidth = 100
-faceheight = 19
+faceheight = 21
 
 [http://aptosid.com/index.php?module=News&func=view&theme=rss]
 name = aptosid
@@ -231,8 +231,8 @@ faceheight = 12
 [http://blog.serviceplatform.org/light/atom.xml]
 name = SPACEflight
 face = deriv/SPACEflight
-facewidth = 100
-faceheight = 35
+facewidth = 64
+faceheight = 64
 
 [http://stormos.org/blog/feed]
 name = StormOS
@@ -258,12 +258,6 @@ face = deriv/Ubuntu
 facewidth = 100
 faceheight = 22
 
-[http://vanillux.org/feed/]
-name = Vanillux
-face = deriv/Vanillux
-facewidth = 100
-faceheight = 29
-
 [http://www.punknix.com/node/feed]
 name = Voyage Linux developers
 face = deriv/VoyageLinux
@@ -274,9 +268,9 @@ faceheight = 31
 name = Vyatta
 face = deriv/Vyatta
 facewidth = 100
-faceheight = 23
+faceheight = 27
 
-[http://semplicedev.posterous.com/rss.xml]
+[http://blog.semplice-linux.org/rss.xml]
 name = Semplice
 face = deriv/semplice
 facewidth = 100
@@ -286,5 +280,5 @@ faceheight = 100
 name = siduction
 face = deriv/siduction
 facewidth = 100
-faceheight = 25
+faceheight = 27
 
