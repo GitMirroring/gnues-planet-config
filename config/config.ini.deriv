@@ -240,6 +240,12 @@ face = deriv/SPACEflight
 facewidth = 64
 faceheight = 64
 
+[http://www.sprezzatech.com/rss.xml]
+name = SprezzOS developers
+face = deriv/SprezzOS
+facewidth = 100
+faceheight = 25
+
 [http://stormos.org/blog/feed]
 name = StormOS
 face = deriv/StormOS
