@@ -179,13 +179,7 @@ face = deriv/Emdebian
 facewidth = 100
 faceheight = 19
 
-[http://tux-a-solta.blogspot.com/feeds/posts/default]
-name = Epidemic-Linux developers
-face = deriv/Epidemic-Linux
-facewidth = 91
-faceheight = 86
-
-[http://rweu.blogspot.com/feeds/posts/default]
+[http://epidemiclinux.blogspot.com/feeds/posts/default]
 name = Epidemic-Linux developers
 face = deriv/Epidemic-Linux
 facewidth = 91
