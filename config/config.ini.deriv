@@ -282,6 +282,12 @@ face = deriv/Vyatta
 facewidth = 100
 faceheight = 27
 
+[http://webconverger.org/blog/index.rss]
+name = Webconverger
+face = deriv/Webconverger
+facewidth = 100
+faceheight = 11
+
 [http://blog.semplice-linux.org/rss.xml]
 name = Semplice
 face = deriv/semplice
