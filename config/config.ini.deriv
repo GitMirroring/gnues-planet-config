@@ -234,6 +234,12 @@ face = deriv/SPACEflight
 facewidth = 64
 faceheight = 64
 
+[http://solusos.com/feed/]
+name = SolusOS
+face = deriv/SolusOS
+facewidth = 100
+faceheight = 33
+
 [http://www.sprezzatech.com/rss.xml]
 name = SprezzOS developers
 face = deriv/SprezzOS
