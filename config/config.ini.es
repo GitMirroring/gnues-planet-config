@@ -181,11 +181,12 @@ face = tincho.png
 facewidth = 100
 faceheight = 100
 
-[http://lavaramano.livejournal.com/data/rss?tag=debian-es]
-name = Mauro Lizaur 
-face = mauro.png
-facewidth = 79
-faceheight = 100
+# 2012-06-09 - joerg - 404
+# [http://lavaramano.livejournal.com/data/rss?tag=debian-es]
+# name = Mauro Lizaur 
+# face = mauro.png
+# facewidth = 79
+# faceheight = 100
 
 [http://www.miriamruiz.es/weblog/?cat=6&feed=rss2]
 name = Miriam Ruiz
