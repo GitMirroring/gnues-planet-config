@@ -150,7 +150,7 @@ name = Jos&eacute; Luis Rivas
 [http://www.perezmeyer.blogspot.com/feeds/posts/default/-/planetdebian-es?alt=rss]
 name = Lisandro Dami&aacute;n Nicanor P&eacute;rez Meyer
 face = lisandropm.png
-facewidth = 100
+facewidth = 78
 faceheight = 100
 
 [http://www.lucianobello.com.ar/category/geek/debian/planeta/feed/]
