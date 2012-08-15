@@ -270,6 +270,12 @@ face = deriv/Ubuntu
 facewidth = 100
 faceheight = 22
 
+[http://blogicons.de/mniewerth/?feed=rss2]
+name = UltimediaOS developers
+face = deriv/UltimediaOS
+facewidth = 100
+faceheight = 16
+
 [http://www.punknix.com/node/feed]
 name = Voyage Linux developers
 face = deriv/VoyageLinux
