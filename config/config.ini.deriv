@@ -246,12 +246,6 @@ face = deriv/SprezzOS
 facewidth = 100
 faceheight = 23
 
-[http://stormos.org/blog/feed]
-name = StormOS
-face = deriv/StormOS
-facewidth = 32
-faceheight = 32
-
 [https://tails.boum.org/news/index.en.rss]
 name = Tails
 face = deriv/Tails
