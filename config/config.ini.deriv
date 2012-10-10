@@ -288,6 +288,12 @@ face = deriv/Webconverger
 facewidth = 100
 faceheight = 11
 
+[http://www.zevenos.com/feed]
+name = ZevenOS-Neptune
+face = deriv/ZevenOS-Neptune
+facewidth = 100
+faceheight = 12
+
 [http://blog.semplice-linux.org/rss.xml]
 name = Semplice
 face = deriv/semplice
