@@ -291,6 +291,12 @@ face = deriv/Webconverger
 facewidth = 100
 faceheight = 11
 
+[https://sourceforge.net/p/whonix/blog/feed.rss]
+name = Whonix
+face = deriv/Whonix
+facewidth = 100
+faceheight = 97
+
 [http://www.zevenos.com/feed]
 name = ZevenOS-Neptune
 face = deriv/ZevenOS-Neptune
