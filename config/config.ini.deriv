@@ -297,6 +297,12 @@ face = deriv/Whonix
 facewidth = 100
 faceheight = 97
 
+[https://sourceforge.net/p/whonix/featureblog/feed.rss]
+name = Whonix developers
+face = deriv/Whonix
+facewidth = 100
+faceheight = 97
+
 [http://www.zevenos.com/feed]
 name = ZevenOS-Neptune
 face = deriv/ZevenOS-Neptune
