@@ -158,7 +158,7 @@ face = deriv/CoreBiz
 facewidth = 100
 faceheight = 37
 
-[http://crunchbanglinux.org/blog/feed/]
+[http://crunchbang.org/news/feed/]
 name = CrunchBang
 face = deriv/Crunchbang
 facewidth = 48
