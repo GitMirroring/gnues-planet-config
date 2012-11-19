@@ -185,8 +185,8 @@ faceheight = 19
 [http://epidemiclinux.blogspot.com/feeds/posts/default]
 name = Epidemic-Linux developers
 face = deriv/Epidemic-Linux
-facewidth = 91
-faceheight = 86
+facewidth = 90
+faceheight = 75
 
 [http://blog.finnix.org/feed/]
 name = Finnix
