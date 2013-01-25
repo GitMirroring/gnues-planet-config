@@ -146,12 +146,6 @@ face = deriv/BlankOn
 facewidth = 100
 faceheight = 17
 
-[http://blankonlinux.blogspot.com/feeds/posts/default]
-name = Blankon developers
-face = deriv/BlankOn
-facewidth = 100
-faceheight = 17
-
 [http://www.lis-blog.com/feed/]
 name = CoreBiz
 face = deriv/CoreBiz
