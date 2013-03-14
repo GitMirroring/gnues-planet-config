@@ -206,6 +206,12 @@ face = deriv/Grml
 facewidth = 100
 faceheight = 47
 
+[http://www.kali.org/feed/]
+name = Kali Linux
+face = deriv/Kali
+facewidth = 100
+faceheight = 68
+
 [http://knopper.net/news.rss]
 name = KNOPPIX
 face = deriv/Knoppix
