@@ -158,7 +158,7 @@ face = deriv/Crunchbang
 facewidth = 48
 faceheight = 48
 
-[http://corenominal.org/feed/]
+[http://v1.corenominal.org/feed/]
 name = CrunchBang developers
 face = deriv/Crunchbang
 facewidth = 48
