@@ -210,7 +210,7 @@ faceheight = 47
 name = Kali Linux
 face = deriv/Kali
 facewidth = 100
-faceheight = 68
+faceheight = 19
 
 [http://knopper.net/news.rss]
 name = KNOPPIX
