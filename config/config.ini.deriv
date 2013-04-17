@@ -126,7 +126,7 @@ future_dates = ignore_date
 name = AlienVault OSSIM
 face = deriv/AlienVault-OSSIM
 facewidth = 100
-faceheight = 34
+faceheight = 44
 
 [http://aptosid.com/index.php?module=News&func=view&theme=rss]
 name = aptosid
