@@ -261,6 +261,12 @@ face = deriv/Tails
 facewidth = 96
 faceheight = 96
 
+[http://planet.tanglu.org/atom.xml]
+name = Tanglu developers
+face = deriv/Tanglu
+facewidth = 100
+faceheight = 36
+
 [http://fridge.ubuntu.com/feed/]
 name = Ubuntu
 face = deriv/Ubuntu
