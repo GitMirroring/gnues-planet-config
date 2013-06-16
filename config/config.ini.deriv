@@ -221,14 +221,16 @@ faceheight = 100
 [http://blog.linuxmint.com/?feed=rss2]
 name = LMDE
 
-[http://www.facebook.com/feeds/page.php?id=169869673046109&format=atom10]
-name = LinuxAdvanced
-face = deriv/LinuxAdvanced
-
 [http://lihuen.linti.unlp.edu.ar/index.php?title=Noticias&action=feed&feed=rss]
 name = Lihuen
 face = deriv/Lihuen
 facewidth = 100
+faceheight = 100
+
+[http://www.facebook.com/feeds/page.php?id=169869673046109&format=atom10]
+name = LinuxAdvanced
+face = deriv/LinuxAdvanced
+facewidth = 84
 faceheight = 100
 
 [http://maemo.org/news/planet-maemo/rss.xml]
