@@ -53,16 +53,16 @@ cache_directory = cache-fr
 
 # Translate the following to your language. Do not change the names, just the
 # text after the =
-syndicationtext = Se dispone de un feed completo en cualquiera de los formatos de sindicación, obtén el enlace correspondiente de uno de los siguientes botones.
-searchtext = Búsqueda
-lastupdatetext = Última actualización:
-utctext = Todos los tiempos están en UTC.
-contacttext = Contacto:
-hiddenfeedstext = Feeds ocultos
-hiddenfeedstext2 = Tienes entradas ocultas.
-showalltext = Mostrar todo
-subscriptionstext = Subscripciones
-feedtext = feed
+syndicationtext = Un flux complet est disponible en de multiple formats via les boutons ci-dessous.
+searchtext = Rechercher
+lastupdatetext = Dernière mise à jour:
+utctext = Tous les horaires sont en UTC.
+contacttext = Contact:
+hiddenfeedstext = Flux masqués
+hiddenfeedstext2 = Vous avez actuellement des entrées masquées.
+showalltext = Tout afficher
+subscriptionstext = Abonnements
+feedtext = flux
 otherplanettext = Planetarium
 
 # Do not change config values below here, just skip to the feeds
