@@ -49,7 +49,7 @@ date_format = %d %B, %Y %I:%M%p
 # new_date_format: strftime format for the 'new_date' template variable
 new_date_format = %B %d, %Y
 # cache_directory: Where cached feeds are stored. Add your 2letter Language code
-cache_directory = cache-fr
+cache_directory = cache/fr
 
 # Translate the following to your language. Do not change the names, just the
 # text after the =
@@ -79,7 +79,7 @@ log_level = DEBUG
 spider_threads = 15
 
 # template_files: Space-separated list of output template files
-template_files = templates/index.html.dj templates/atom.xml.dj templates/rss20.xml.dj templates/rss10.xml.dj templates/opml.xml.dj templates/foafroll.xml.dj
+template_files = code/templates/index.html.dj code/templates/atom.xml.dj code/templates/rss20.xml.dj code/templates/rss10.xml.dj code/templates/opml.xml.dj code/templates/foafroll.xml.dj
 
 # The following provide defaults for each template:
 # items_per_page: How many items to put on each page
@@ -95,9 +95,9 @@ encoding = utf-8
 # locale = C
 
 filters = remove-trackers-and-ads.plugin
-filter_dir = filters
+filter_dir = code/filters
 
-[templates/index.html.dj]
+[code/templates/index.html.dj]
 date_format = %I:%M%P
 
 # Options placed in the [DEFAULT] section provide defaults for the feed
