@@ -299,13 +299,13 @@ face = deriv/Webconverger
 facewidth = 100
 faceheight = 11
 
-[https://sourceforge.net/p/whonix/blog/feed.rss]
+[https://anonymousoperatingsystem.wordpress.com/feed/]
 name = Whonix
 face = deriv/Whonix
 facewidth = 100
 faceheight = 97
 
-[https://sourceforge.net/p/whonix/featureblog/feed.rss]
+[https://anonymousoperatingsystem.wordpress.com/feed/]
 name = Whonix developers
 face = deriv/Whonix
 facewidth = 100
