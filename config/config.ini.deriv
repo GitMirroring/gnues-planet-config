@@ -233,12 +233,6 @@ face = deriv/SPACEflight
 facewidth = 64
 faceheight = 64
 
-[http://www.sprezzatech.com/rss.xml]
-name = SprezzOS developers
-face = deriv/SprezzOS
-facewidth = 100
-faceheight = 23
-
 [https://tails.boum.org/news/index.en.rss]
 name = Tails
 face = deriv/Tails
