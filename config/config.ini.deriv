@@ -140,12 +140,11 @@ face = deriv/Bayanihan
 facewidth = 100
 faceheight = 100
 
-# 2013-10-29, joerg, deactivated, relayed warez download links
-# [http://serambi.blankonlinux.or.id/atom.xml]
-# name = Blankon developers
-# face = deriv/BlankOn
-# facewidth = 100
-# faceheight = 17
+[http://serambi.blankonlinux.or.id/atom.xml]
+name = Blankon developers
+face = deriv/BlankOn
+facewidth = 100
+faceheight = 17
 
 [http://www.lis-blog.com/feed/]
 name = CoreBiz
