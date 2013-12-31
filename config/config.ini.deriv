@@ -227,6 +227,12 @@ face = deriv/Maemo
 facewidth = 100
 faceheight = 12
 
+[http://www.supergrubdisk.org/feed/]
+name = rescatux
+face = deriv/Rescatux
+facewidth = 100
+faceheight = 81
+
 [http://blog.serviceplatform.org/light/atom.xml]
 name = SPACEflight
 face = deriv/SPACEflight
