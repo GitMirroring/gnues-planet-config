@@ -299,6 +299,12 @@ face = deriv/ZevenOS-Neptune
 facewidth = 100
 faceheight = 12
 
+[http://thegnewsenseblog.wordpress.com/feed/]
+name = gNewSense
+face = deriv/gNewSense
+facewidth = 100
+faceheight = 30
+
 [http://blog.semplice-linux.org/rss.xml]
 name = Semplice
 face = deriv/semplice
