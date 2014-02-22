@@ -249,7 +249,7 @@ faceheight = 96
 name = Tanglu developers
 face = deriv/Tanglu
 facewidth = 100
-faceheight = 36
+faceheight = 33
 
 [http://fridge.ubuntu.com/feed/]
 name = Ubuntu
