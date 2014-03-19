@@ -150,6 +150,9 @@ name = Jos&eacute; Luis Redrejo
 [http://ghostbar.ath.cx/tag/planeta-debian/feed/atom/]
 name = Jos&eacute; Luis Rivas
 
+[http://larjona.wordpress.com/tag/espanol/feed/]
+name = Laura Arjona
+
 [http://www.perezmeyer.blogspot.com/feeds/posts/default/-/planetdebian-es?alt=rss]
 name = Lisandro Dami&aacute;n Nicanor P&eacute;rez Meyer
 face = lisandropm.png
