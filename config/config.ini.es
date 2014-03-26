@@ -122,7 +122,7 @@ future_dates = ignore_date
 # face = filename of your hackergotchi in heads (or leave out entirely)
 # facewidth/faceheight = size of your hackergotchi, if not default
 
-[hhttp://blog.inittab.org/feed/]
+[http://blog.inittab.org/feed/]
 name = Alberto Gonzalez Iniesta
 
 [http://alerios.blogspot.com/atom.xml]
