@@ -331,3 +331,9 @@ name = siduction
 face = deriv/siduction
 facewidth = 100
 faceheight = 27
+
+[https://xanadulinux.wordpress.com/feed/]
+name = Xanadu
+face = deriv/xanadu
+facewidth = 100
+faceheight = 100
