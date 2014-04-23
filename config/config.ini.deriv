@@ -263,6 +263,9 @@ face = deriv/Tanglu
 facewidth = 100
 faceheight = 33
 
+[http://www.turnkeylinux.org/blog/feed]
+name = TurnKey Linux
+
 [http://fridge.ubuntu.com/feed/]
 name = Ubuntu
 face = deriv/Ubuntu
