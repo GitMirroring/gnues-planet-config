@@ -337,3 +337,9 @@ name = Xanadu
 face = deriv/xanadu
 facewidth = 100
 faceheight = 100
+
+[https://sinfallas.wordpress.com/feed/]
+name = Xanadu developers
+face = deriv/xanadu
+facewidth = 100
+faceheight = 100
