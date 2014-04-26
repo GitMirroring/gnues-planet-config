@@ -265,6 +265,9 @@ faceheight = 33
 
 [http://www.turnkeylinux.org/blog/feed]
 name = TurnKey Linux
+face = deriv/TurnKeyLinux
+facewidth = 90
+faceheight = 92
 
 [http://fridge.ubuntu.com/feed/]
 name = Ubuntu
