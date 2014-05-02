@@ -254,8 +254,8 @@ faceheight = 64
 [https://tails.boum.org/news/index.en.rss]
 name = Tails
 face = deriv/Tails
-facewidth = 96
-faceheight = 96
+facewidth = 100
+faceheight = 100
 
 [http://planet.tanglu.org/atom.xml]
 name = Tanglu developers
