@@ -37,10 +37,10 @@
 [Planet]
 # name: Your planet's name
 # link: Link to the main page
-# owner_name: Your name
-# owner_email: Your e-mail address
 name = Planet Debian French
 link = http://planet.debian.org/fr/
+# language: short language code for the <html ... lang=""> tag
+language = fr
 
 # output_dir: Directory to place output files. Add your 2letter Language code
 output_dir = www/fr

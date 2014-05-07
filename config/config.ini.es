@@ -39,6 +39,8 @@
 name = Planet Debian Spanish
 # link: Link to the main planet page
 link = http://planet.debian.org/es/
+# language: short language code for the <html ... lang=""> tag
+language = es
 
 # output_dir: Directory to place output files. Add your 2letter Language code
 output_dir = www/es
