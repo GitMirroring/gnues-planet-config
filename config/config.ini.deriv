@@ -312,7 +312,7 @@ facewidth = 100
 faceheight = 97
 
 [http://www.zevenos.com/feed]
-name = ZevenOS-Neptune
+name = Neptune
 face = deriv/ZevenOS-Neptune
 facewidth = 100
 faceheight = 12
