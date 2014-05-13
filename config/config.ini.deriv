@@ -208,6 +208,12 @@ face = deriv/HandyLinux
 facewidth = 54
 faceheight = 47
 
+[http://arpinux.org/devblog/feed/rss]
+name = HandyLinux developers
+face = deriv/HandyLinux
+facewidth = 54
+faceheight = 47
+
 [http://www.kali.org/feed/]
 name = Kali Linux
 face = deriv/Kali
