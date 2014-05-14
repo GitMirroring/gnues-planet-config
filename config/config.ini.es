@@ -152,7 +152,7 @@ name = Fernando C Estrada
 [http://www.itais.net/feed/atom/]
 name = Jos&eacute; Luis Redrejo
 
-[http://ghostbar.ath.cx/tag/planeta-debian/feed/atom/]
+[http://ghostbar.co/feed-planetadebian.xml]
 name = Jos&eacute; Luis Rivas
 
 [http://larjona.wordpress.com/tag/espanol/feed/]
