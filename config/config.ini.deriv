@@ -346,11 +346,11 @@ faceheight = 27
 [https://xanadulinux.wordpress.com/feed/]
 name = Xanadu
 face = deriv/xanadu
-facewidth = 60
+facewidth = 100
 faceheight = 100
 
 [https://sinfallas.wordpress.com/feed/]
 name = Xanadu developers
 face = deriv/xanadu
-facewidth = 60
+facewidth = 100
 faceheight = 100
