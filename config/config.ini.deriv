@@ -166,6 +166,12 @@ face = deriv/Crunchbang
 facewidth = 48
 faceheight = 48
 
+[http://cumulusnetworks.com/blog/feed/]
+name = Cumulus Linux
+face = deriv/CumulusLinux
+facewidth = 100
+faceheight = 66
+
 [http://blog.doudoulinux.org/feed/atom]
 name = DoudouLinux
 face = deriv/DoudouLinux
