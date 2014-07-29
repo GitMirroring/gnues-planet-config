@@ -265,6 +265,12 @@ face = deriv/SPACEflight
 facewidth = 64
 faceheight = 64
 
+[http://solydxk.com/feed/]
+name = SolydXK
+face = deriv/SolydXK
+facewidth = 100
+faceheight = 54
+
 [https://tails.boum.org/news/index.en.rss]
 name = Tails
 face = deriv/Tails
