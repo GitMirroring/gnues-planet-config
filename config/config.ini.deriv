@@ -293,13 +293,13 @@ faceheight = 92
 name = Ubuntu
 face = deriv/Ubuntu
 facewidth = 100
-faceheight = 22
+faceheight = 23
 
 [http://planet.ubuntu.com/rss20.xml]
 name = Ubuntu developers
 face = deriv/Ubuntu
 facewidth = 100
-faceheight = 22
+faceheight = 23
 
 [http://blogicons.de/mniewerth/?feed=rss2]
 name = UltimediaOS developers
