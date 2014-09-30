@@ -253,6 +253,12 @@ face = deriv/Parsix
 facewidth = 100
 faceheight = 37
 
+[https://qlustar.com/rss.xml]
+name = Qlustar
+face = deriv/Qlustar
+facewidth = 100
+faceheight = 38
+
 [http://www.supergrubdisk.org/feed/]
 name = rescatux
 face = deriv/Rescatux
