@@ -220,7 +220,7 @@ face = deriv/HandyLinux
 facewidth = 54
 faceheight = 47
 
-[http://www.kali.org/feed/]
+[https://www.kali.org/feed/]
 name = Kali Linux
 face = deriv/Kali
 facewidth = 100
