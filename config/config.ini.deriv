@@ -172,6 +172,12 @@ face = deriv/CumulusLinux
 facewidth = 100
 faceheight = 66
 
+[http://cyborg.ztrela.com/sitemap.xml]
+name = The Next Generation Penetration Testing Distro
+face = deriv/CyborgLinux
+facewidth = 100
+faceheight = 33
+
 [http://blog.doudoulinux.org/feed/atom]
 name = DoudouLinux
 face = deriv/DoudouLinux
