@@ -277,6 +277,12 @@ face = deriv/SolydXK
 facewidth = 100
 faceheight = 54
 
+[http://sparkylinux.org/feed/]
+name = SparkyLinux
+face = deriv/SparkyLinux
+facewidth = 100
+faceheight = 100
+
 [https://tails.boum.org/news/index.en.rss]
 name = Tails
 face = deriv/Tails
