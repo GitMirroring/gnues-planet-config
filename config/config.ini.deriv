@@ -173,7 +173,7 @@ facewidth = 100
 faceheight = 66
 
 [http://cyborg.ztrela.com/sitemap.xml]
-name = The Next Generation Penetration Testing Distro
+name = Cyborg Linux
 face = deriv/CyborgLinux
 facewidth = 100
 faceheight = 33
