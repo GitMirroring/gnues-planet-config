@@ -349,7 +349,7 @@ face = deriv/ZevenOS-Neptune
 facewidth = 100
 faceheight = 12
 
-[http://thegnewsenseblog.wordpress.com/feed/]
+[https://thegnewsenseblog.wordpress.com/feed/]
 name = gNewSense
 face = deriv/gNewSense
 facewidth = 100
