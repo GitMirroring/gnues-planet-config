@@ -163,6 +163,12 @@ name = Gr&#233;gory Colpart
 face = reg.png
 #(face dispo. ici : http://gcolpart.evolix.net/pics/reg.png)
 
+[http://blog.trankil.info/feed/tag/DebianPlanet/rss2]
+name = J. Fernando Lagrange
+face = lowmemory.png
+facewidth = 70
+faceheight = 70
+
 [http://jean-christophe.dubacq.fr/superfeed/lang:fr/tag:debian?navlang=fr]
 name = Jean-Christophe Dubacq
 face = jcdubacq.png
