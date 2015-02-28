@@ -178,6 +178,9 @@ faceheight = 90
 #[http://julien.danjou.info/blog/rss.php?lang=fr&cat=Debian]
 #name = Julien Danjou
 
+[http://sathieu.wordpress.com/tag/planetdebianfr/feed/]
+name = Mathieu Parent
+
 [http://www-public.it-sudparis.eu/~berger_o/weblog/tag/debian-fr/feed/]
 name = Olivier Berger (pro)
 
