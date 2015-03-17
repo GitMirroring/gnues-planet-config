@@ -202,11 +202,11 @@ face = deriv/Grml
 facewidth = 100
 faceheight = 47
 
-[http://handylinux.org/blog/feed/rss]
+[http://blog.handylinux.org/feed/rss]
 name = HandyLinux
 face = deriv/HandyLinux
-facewidth = 54
-faceheight = 47
+facewidth = 100
+faceheight = 100
 
 [https://www.kali.org/feed/]
 name = Kali Linux
