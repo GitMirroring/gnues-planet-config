@@ -259,6 +259,12 @@ face = deriv/SPACEflight
 facewidth = 64
 faceheight = 64
 
+[http://www.debian-srbija.iz.rs/feeds/posts/default]
+name = Serbian GNU/Linux
+face = deriv/SerbianLinux
+facewidth = 100
+faceheight = 23
+
 [http://solydxk.com/feed/]
 name = SolydXK
 face = deriv/SolydXK
