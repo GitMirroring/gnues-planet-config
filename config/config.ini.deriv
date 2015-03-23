@@ -313,6 +313,12 @@ face = deriv/UltimediaOS
 facewidth = 100
 faceheight = 16
 
+[http://blog.univention.com/feed/]
+name = Univention Corporate Server
+face = deriv/UniventionCorporateServer
+facewidth = 100
+faceheight = 24
+
 [http://www.punknix.com/node/feed]
 name = Voyage Linux developers
 face = deriv/VoyageLinux
