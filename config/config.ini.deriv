@@ -259,7 +259,7 @@ face = deriv/SPACEflight
 facewidth = 64
 faceheight = 64
 
-[http://www.debian-srbija.iz.rs/feeds/posts/default]
+[http://www.debian-srbija.iz.rs/feeds/posts/default/-/serbian]
 name = Serbian GNU/Linux
 face = deriv/SerbianLinux
 facewidth = 100
