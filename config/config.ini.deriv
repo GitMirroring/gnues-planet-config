@@ -139,8 +139,8 @@ faceheight = 30
 [http://arc-team-open-research.blogspot.com/feeds/posts/default]
 name = ArcheOS
 face = deriv/ArcheOS
-facewidth = 100
-faceheight = 100
+facewidth = 80
+faceheight = 80
 
 [http://bayanihan.gov.ph/index.php?format=feed&type=rss]
 name = Bayanihan Linux
