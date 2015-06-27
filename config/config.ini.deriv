@@ -247,6 +247,12 @@ face = deriv/Parsix
 facewidth = 100
 faceheight = 37
 
+[http://forum.proxmox.com/external.php?type=RSS2&forumids=7]
+name = Proxmox VE
+face = deriv/Proxmox
+facewidth = 100
+faceheight = 11
+
 [https://qlustar.com/rss.xml]
 name = Qlustar
 face = deriv/Qlustar
