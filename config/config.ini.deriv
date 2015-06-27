@@ -124,7 +124,7 @@ future_dates = ignore_date
 #
 ###################################################################
 
-[http://labs.alienvault.com/labs/index.php/feed/]
+[http://feeds.feedblitz.com/alienvaultotx&x=1]
 name = AlienVault OSSIM
 face = deriv/AlienVault-OSSIM
 facewidth = 100
