@@ -241,9 +241,6 @@ face = deriv/Maemo
 facewidth = 100
 faceheight = 12
 
-[http://blog.laptop.org/feed/]
-name = OLPC
-
 [https://www.facebook.com/feeds/page.php?id=173232152728198&format=rss20]
 name = Parsix developers
 face = deriv/Parsix
