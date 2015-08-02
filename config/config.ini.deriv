@@ -367,11 +367,11 @@ face = deriv/gNewSense
 facewidth = 100
 faceheight = 30
 
-[http://blog.semplice-linux.org/rss.xml]
+[http://semplice-linux.org/blog/rss]
 name = Semplice
 face = deriv/semplice
 facewidth = 100
-faceheight = 100
+faceheight = 22
 
 [http://news.siduction.org/feed/]
 name = siduction
