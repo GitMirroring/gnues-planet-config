@@ -214,6 +214,12 @@ face = deriv/HandyLinux
 facewidth = 100
 faceheight = 100
 
+[http://bugs.huayragnulinux.com.ar/projects/huayra-gnu-linux/news.atom]
+name = Huayra GNU/Linux developers
+face = deriv/Huayra
+facewidth = 100
+faceheight = 55
+
 [https://www.kali.org/feed/]
 name = Kali Linux
 face = deriv/Kali
