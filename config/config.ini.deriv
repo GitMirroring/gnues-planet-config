@@ -235,6 +235,9 @@ faceheight = 100
 [http://blog.linuxmint.com/?feed=rss2]
 name = LMDE
 
+[http://www.it-muenchen-blog.de/index.php/feed/]
+name = LiMux
+
 [http://lihuen.linti.unlp.edu.ar/index.php?title=Noticias&action=feed&feed=rss]
 name = Lihuen
 face = deriv/Lihuen
