@@ -205,7 +205,7 @@ facewidth = 73
 faceheight = 88
 
 [http://ascendances.wordpress.com/category/debian/feed/]
-name = St&eacute;phane Blondon
+name = Stéphane Blondon
 
 [http://tanguy.ortolo.eu/blog/planet/debian-fr.rss]
 name = Tanguy Ortolo

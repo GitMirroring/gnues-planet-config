@@ -128,7 +128,7 @@ future_dates = ignore_date
 name = Alberto Gonzalez Iniesta
 
 [http://alerios.blogspot.com/atom.xml]
-name = Alejandro R&iacute;os P.
+name = Alejandro Ríos P.
 
 [http://ekaia.org/blog/category/spanish/debian-spanish/feed/]
 name = Ana Beatriz Guerrero Lopez
@@ -144,22 +144,22 @@ name = Fernando C Estrada
 
 # 2011-12-14 - joerg - NXDOMAIN
 # [http://blog.bureado.com.ve/?feed=rss2&cat=13]
-# name = Jos&eacute; Parrella
+# name = José Parrella
 # face = bureado.png
 # facewidth = 80
 # faceheight = 98
 
 [http://www.itais.net/feed/atom/]
-name = Jos&eacute; Luis Redrejo
+name = José Luis Redrejo
 
 [http://ghostbar.co/feed-planetadebian.xml]
-name = Jos&eacute; Luis Rivas
+name = José Luis Rivas
 
 [http://larjona.wordpress.com/tag/espanol/feed/]
 name = Laura Arjona
 
 [http://www.perezmeyer.blogspot.com/feeds/posts/default/-/planetdebian-es?alt=rss]
-name = Lisandro Dami&aacute;n Nicanor P&eacute;rez Meyer
+name = Lisandro Damián Nicanor Pérez Meyer
 face = lisandropm.png
 facewidth = 78
 faceheight = 100
@@ -187,7 +187,7 @@ name = Mario Izquierdo
 # faceheight = 103
 
 [http://howtorecognise.mine.nu/feeds/categories/9-Planeta-Debian.rss]
-name = Mart&iacute;n Ferrari
+name = Martín Ferrari
 face = tincho.png
 facewidth = 100
 faceheight = 100
@@ -209,12 +209,12 @@ facewidth = 95
 name = Nacho Barrientos Arias
 
 [http://elchipote.wordpress.com/category/planetadebian/feed/atom/]
-name = Norman Garc&iacute;a
+name = Norman García
 face = n0rman.png 
 
 
 [http://churropolis.org/?feed=rss2&cat=9]
-name = Ren&eacute; Mayorga
+name = René Mayorga
 face = rmayorga.png
 facewidth = 90
 faceheight = 102
