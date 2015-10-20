@@ -142,12 +142,6 @@ face = deriv/ArcheOS
 facewidth = 80
 faceheight = 80
 
-[http://bayanihan.gov.ph/index.php?format=feed&type=rss]
-name = Bayanihan Linux
-face = deriv/Bayanihan
-facewidth = 100
-faceheight = 100
-
 [http://serambi.blankonlinux.or.id/atom.xml]
 name = Blankon developers
 face = deriv/BlankOn
