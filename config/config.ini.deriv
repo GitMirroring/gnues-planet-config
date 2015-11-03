@@ -154,7 +154,7 @@ face = deriv/CoreBiz
 facewidth = 100
 faceheight = 37
 
-[http://cumulusnetworks.com/blog/feed/]
+[https://cumulusnetworks.com/blog/feed/]
 name = Cumulus Linux
 face = deriv/CumulusLinux
 facewidth = 100
