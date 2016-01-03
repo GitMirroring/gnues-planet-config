@@ -122,7 +122,7 @@ future_dates = ignore_date
 # face = filename of your hackergotchi in heads (or leave out entirely)
 # facewidth/faceheight = size of your hackergotchi, if not default
 
-[http://blog.aurel32.net/wp-rss2.php?cat=8]
+[https://blog.aurel32.net/wp-rss2.php?cat=8]
 name = Aur&#233;lien Jarno
 face = aurel32.png
 facewidth = 65
