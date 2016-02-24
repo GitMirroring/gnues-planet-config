@@ -172,7 +172,7 @@ face = deriv/DoudouLinux
 facewidth = 100
 faceheight = 48
 
-[http://www.epidemiclinux.org/feed/]
+[http://www.epidemiclinux.org/?feed=rss2]
 name = Epidemic-Linux
 face = deriv/Epidemic-Linux
 facewidth = 90
@@ -274,7 +274,7 @@ face = deriv/SerbianLinux
 facewidth = 100
 faceheight = 23
 
-[http://solydxk.com/feed/]
+[https://solydxk.com/feed/]
 name = SolydXK
 face = deriv/SolydXK
 facewidth = 100
