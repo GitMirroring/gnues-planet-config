@@ -334,7 +334,7 @@ face = deriv/VoyageLinux
 facewidth = 100
 faceheight = 31
 
-[http://blog.vyos.net/rss]
+[http://blog.vyos.net/posts.atom]
 name = VyOS
 face = deriv/VyOS
 facewidth = 100
