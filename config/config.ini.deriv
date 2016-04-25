@@ -172,6 +172,12 @@ face = deriv/DoudouLinux
 facewidth = 100
 faceheight = 48
 
+[http://emmabuntus.sourceforge.net/blog/feed/]
+name = Emmabuntüs Debian Edition
+face = deriv/EmmabuntusDE
+facewidth = 100
+faceheight = 100
+
 [http://www.epidemiclinux.org/feed/]
 name = Epidemic-Linux
 face = deriv/Epidemic-Linux
