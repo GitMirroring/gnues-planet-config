@@ -218,7 +218,7 @@ faceheight = 100
 name = Huayra GNU/Linux developers
 face = deriv/Huayra
 facewidth = 100
-faceheight = 55
+faceheight = 54
 
 [https://www.kali.org/feed/]
 name = Kali Linux
