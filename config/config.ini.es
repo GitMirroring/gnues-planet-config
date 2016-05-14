@@ -130,7 +130,7 @@ name = Alberto Gonzalez Iniesta
 [http://alerios.blogspot.com/atom.xml]
 name = Alejandro Ríos P.
 
-[http://ekaia.org/blog/category/spanish/debian-spanish/feed/]
+[http://ekaia.org/blog/feed/planet-debian-es.rss]
 name = Ana Beatriz Guerrero Lopez
 face = ana.png
 facewidth = 90
