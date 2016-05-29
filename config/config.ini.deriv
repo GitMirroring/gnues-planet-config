@@ -142,6 +142,12 @@ face = deriv/ArcheOS
 facewidth = 80
 faceheight = 80
 
+[http://www.armbian.com/feed/]
+name = ARMBIAN
+face = deriv/Armbian
+facewidth = 100
+faceheight = 25
+
 [http://serambi.blankonlinux.or.id/atom.xml]
 name = Blankon developers
 face = deriv/BlankOn
