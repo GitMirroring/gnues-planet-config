@@ -154,6 +154,9 @@ face = deriv/BlankOn
 facewidth = 100
 faceheight = 17
 
+[https://forums.bunsenlabs.org/extern.php?action=feed&fid=12&type=atom]
+name = BunsenLabs Linux
+
 [https://sourceforge.net/p/clonezilla/news/feed.rss]
 name = Clonezilla live
 face = deriv/Clonezilla
