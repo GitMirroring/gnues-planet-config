@@ -265,12 +265,6 @@ face = deriv/Maemo
 facewidth = 100
 faceheight = 12
 
-[https://www.facebook.com/feeds/page.php?id=173232152728198&format=rss20]
-name = Parsix developers
-face = deriv/Parsix
-facewidth = 100
-faceheight = 37
-
 [http://forum.proxmox.com/external.php?type=RSS2&forumids=7]
 name = Proxmox VE
 face = deriv/Proxmox
