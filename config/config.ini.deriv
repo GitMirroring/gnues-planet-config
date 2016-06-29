@@ -331,7 +331,7 @@ face = deriv/Ubuntu
 facewidth = 100
 faceheight = 23
 
-[http://blog.univention.com/feed/]
+[https://www.univention.com/news/blog-en/feed/]
 name = Univention Corporate Server
 face = deriv/UniventionCorporateServer
 facewidth = 100
