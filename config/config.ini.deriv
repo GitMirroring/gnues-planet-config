@@ -283,6 +283,11 @@ face = deriv/Rescatux
 facewidth = 100
 faceheight = 81
 
+[https://www.stamus-networks.com/feed/]
+face = deriv/SELKS
+facewidth = 100
+faceheight = 35
+
 [http://www.debian-srbija.iz.rs/feeds/posts/default/-/serbian]
 name = Serbian GNU/Linux
 face = deriv/SerbianLinux
