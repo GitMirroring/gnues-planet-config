@@ -352,7 +352,7 @@ faceheight = 31
 name = VyOS
 face = deriv/VyOS
 facewidth = 100
-faceheight = 100
+faceheight = 47
 
 [http://webconverger.org/blog/index.rss]
 name = Webconverger
