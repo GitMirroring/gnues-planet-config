@@ -265,6 +265,12 @@ face = deriv/Maemo
 facewidth = 100
 faceheight = 12
 
+[https://osmc.tv/rss/]
+name = OSMC
+face = deriv/OSMC
+facewidth = 100
+faceheight = 100
+
 [http://forum.proxmox.com/external.php?type=RSS2&forumids=7]
 name = Proxmox VE
 face = deriv/Proxmox
