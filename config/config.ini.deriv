@@ -275,7 +275,7 @@ faceheight = 100
 name = Proxmox VE
 face = deriv/Proxmox
 facewidth = 100
-faceheight = 11
+faceheight = 15
 
 [https://qlustar.com/rss.xml]
 name = Qlustar
