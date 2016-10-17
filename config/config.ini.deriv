@@ -271,6 +271,12 @@ face = deriv/OSMC
 facewidth = 100
 faceheight = 100
 
+[https://blog.parrotsec.org/feed/]
+name = Parrot Security
+face = deriv/ParrotSecurity
+facewidth = 90
+faceheight = 79
+
 [http://forum.proxmox.com/external.php?type=RSS2&forumids=7]
 name = Proxmox VE
 face = deriv/Proxmox
