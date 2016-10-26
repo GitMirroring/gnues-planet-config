@@ -300,6 +300,12 @@ face = deriv/SELKS
 facewidth = 100
 faceheight = 35
 
+[http://blog.salentos.it/feed/]
+name = SalentOS
+face = deriv/SalentOS
+facewidth = 100
+faceheight = 100
+
 [http://www.debian-srbija.iz.rs/feeds/posts/default/-/serbian]
 name = Serbian GNU/Linux
 face = deriv/SerbianLinux
