@@ -318,7 +318,7 @@ face = deriv/SolydXK
 facewidth = 100
 faceheight = 54
 
-[http://sparkylinux.org/feed/]
+[https://sparkylinux.org/feed/]
 name = SparkyLinux
 face = deriv/SparkyLinux
 facewidth = 100
