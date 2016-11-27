@@ -263,7 +263,7 @@ faceheight = 100
 name = Maemo developers
 face = deriv/Maemo
 facewidth = 100
-faceheight = 12
+faceheight = 23
 
 [https://osmc.tv/rss/]
 name = OSMC
