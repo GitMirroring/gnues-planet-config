@@ -193,12 +193,6 @@ face = deriv/EmmabuntusDE
 facewidth = 100
 faceheight = 100
 
-[http://www.epidemiclinux.org/feed/]
-name = Epidemic-Linux
-face = deriv/Epidemic-Linux
-facewidth = 90
-faceheight = 75
-
 [http://epidemiclinux.blogspot.com/feeds/posts/default]
 name = Epidemic-Linux developers
 face = deriv/Epidemic-Linux
