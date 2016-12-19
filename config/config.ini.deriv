@@ -193,7 +193,7 @@ face = deriv/EmmabuntusDE
 facewidth = 100
 faceheight = 100
 
-[http://blog.finnix.org/feed.xml]
+[https://blog.finnix.org/feed.xml]
 name = Finnix
 face = deriv/Finnix
 facewidth = 100
