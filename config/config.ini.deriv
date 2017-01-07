@@ -152,7 +152,7 @@ faceheight = 25
 name = Blankon developers
 face = deriv/BlankOn
 facewidth = 100
-faceheight = 17
+faceheight = 23
 
 [https://forums.bunsenlabs.org/extern.php?action=feed&fid=12&type=atom]
 name = BunsenLabs Linux
