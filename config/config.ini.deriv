@@ -253,6 +253,12 @@ face = deriv/Maemo
 facewidth = 100
 faceheight = 23
 
+[http://www.netrunner.com/feed/]
+name = Netrunner
+face = deriv/Netrunner
+facewidth = 100
+faceheight = 21
+
 [https://osmc.tv/rss/]
 name = OSMC
 face = deriv/OSMC
