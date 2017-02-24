@@ -149,8 +149,9 @@ name = Fernando C Estrada
 # facewidth = 80
 # faceheight = 98
 
-[http://www.itais.net/feed/atom/]
-name = José Luis Redrejo
+# 2017-02-24 - got hacked :-(
+# [http://www.itais.net/feed/atom/]
+# name = José Luis Redrejo
 
 [http://ghostbar.co/feed-planetadebian.xml]
 name = José Luis Rivas
