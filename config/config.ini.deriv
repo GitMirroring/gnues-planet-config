@@ -283,6 +283,12 @@ face = deriv/Qlustar
 facewidth = 100
 faceheight = 38
 
+[http://www.qubes-os.org/feed.xml]
+name = Qubes
+face = deriv/Qubes
+facewidth = 100
+faceheight = 100
+
 [http://www.supergrubdisk.org/feed/]
 name = rescatux
 face = deriv/Rescatux
