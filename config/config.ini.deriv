@@ -154,7 +154,7 @@ face = deriv/BlankOn
 facewidth = 100
 faceheight = 23
 
-[https://forums.bunsenlabs.org/extern.php?action=feed&fid=12&type=atom]
+[https://www.bunsenlabs.org/feed/news/atom]
 name = BunsenLabs Linux
 
 [https://sourceforge.net/p/clonezilla/news/feed.rss]
