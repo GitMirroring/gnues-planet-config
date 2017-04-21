@@ -283,7 +283,7 @@ face = deriv/Qlustar
 facewidth = 100
 faceheight = 38
 
-[http://www.qubes-os.org/feed.xml]
+[https://www.qubes-os.org/feed.xml]
 name = Qubes
 face = deriv/Qubes
 facewidth = 100
@@ -341,7 +341,7 @@ face = deriv/ToriOS
 facewidth = 100
 faceheight = 100
 
-[http://www.turnkeylinux.org/blog/feed]
+[https://www.turnkeylinux.org/blog/feed]
 name = TurnKey Linux
 face = deriv/TurnKeyLinux
 facewidth = 90
