@@ -377,6 +377,12 @@ face = deriv/VyOS
 facewidth = 100
 faceheight = 47
 
+[http://blog.wazo.community/feeds/all.atom.xml]
+name = Wazo
+face = deriv/Wazo
+facewidth = 84
+faceheight = 18
+
 [http://webconverger.org/blog/index.rss]
 name = Webconverger
 face = deriv/Webconverger
