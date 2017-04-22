@@ -171,9 +171,6 @@ faceheight = 37
 
 [https://cumulusnetworks.com/blog/feed/]
 name = Cumulus Linux
-face = deriv/CumulusLinux
-facewidth = 100
-faceheight = 66
 
 [http://cyborg.ztrela.com/feed/]
 name = Cyborg Linux
