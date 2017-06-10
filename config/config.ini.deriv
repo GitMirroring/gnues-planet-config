@@ -377,8 +377,8 @@ faceheight = 47
 [http://blog.wazo.community/feeds/all.atom.xml]
 name = Wazo
 face = deriv/Wazo
-facewidth = 84
-faceheight = 18
+facewidth = 95
+faceheight = 25
 
 [http://webconverger.org/blog/index.rss]
 name = Webconverger
