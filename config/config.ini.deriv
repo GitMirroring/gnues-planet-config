@@ -124,6 +124,12 @@ future_dates = ignore_date
 #
 ###################################################################
 
+[https://jonathancarter.org/feed/]
+name = AIMS Desktop developers
+face = deriv/AIMS_Desktop
+facewidth = 100
+faceheight = 21
+
 [http://feeds.feedblitz.com/alienvaultotx&x=1]
 name = AlienVault OSSIM
 face = deriv/AlienVault-OSSIM
