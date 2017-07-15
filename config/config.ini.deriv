@@ -410,6 +410,12 @@ face = deriv/ZevenOS-Neptune
 facewidth = 100
 faceheight = 12
 
+[https://www.zevenet.com/feed]
+name = ZEVENET
+face = deriv/Zevenet
+facewidth = 100
+faceheight = 19
+
 [http://www.ev3dev.org/news/atom.xml]
 name = ev3dev
 face = deriv/ev3dev
