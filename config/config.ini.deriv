@@ -184,7 +184,7 @@ face = deriv/CyborgLinux
 facewidth = 100
 faceheight = 33
 
-[https://www.deepin.org/feed/]
+[https://www.deepin.org/en/feed/]
 name = Deepin
 face = deriv/Deepin
 facewidth = 32
