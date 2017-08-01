@@ -208,6 +208,12 @@ face = deriv/Finnix
 facewidth = 100
 faceheight = 29
 
+[https://www.greenbone.net/en/feed/]
+name = GreenboneOS
+face = deriv/GreenboneOS
+facewidth = 71
+faceheight = 100
+
 [https://blog.grml.org/feeds/index.rss2]
 name = Grml
 face = deriv/Grml
