@@ -286,6 +286,12 @@ face = deriv/Proxmox
 facewidth = 100
 faceheight = 15
 
+[https://puri.sm/feed/]
+name = Purism PureOS
+face = deriv/Purism
+facewidth = 100
+faceheight = 21
+
 [https://qlustar.com/rss.xml]
 name = Qlustar
 face = deriv/Qlustar
