@@ -262,7 +262,7 @@ face = deriv/Maemo
 facewidth = 100
 faceheight = 23
 
-[http://www.netrunner.com/feed/]
+[https://www.netrunner.com/feed/]
 name = Netrunner
 face = deriv/Netrunner
 facewidth = 100
