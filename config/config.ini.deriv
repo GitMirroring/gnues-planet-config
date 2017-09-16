@@ -154,6 +154,12 @@ face = deriv/Armbian
 facewidth = 100
 faceheight = 25
 
+[http://www.bccd.net/blog/feed]
+name = BCCD
+face = deriv/BCCD
+facewidth = 100
+faceheight = 49
+
 [http://serambi.blankonlinux.or.id/atom.xml]
 name = Blankon developers
 face = deriv/BlankOn
