@@ -280,6 +280,12 @@ face = deriv/OSMC
 facewidth = 100
 faceheight = 100
 
+[http://www.pardus.org.tr/feed/]
+name = Pardus
+face = deriv/Pardus
+facewidth = 100
+faceheight = 40
+
 [https://blog.parrotsec.org/feed/]
 name = Parrot Security
 face = deriv/ParrotSecurity
