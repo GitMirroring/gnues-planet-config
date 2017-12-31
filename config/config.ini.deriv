@@ -142,7 +142,7 @@ face = deriv/Aptosid
 facewidth = 100
 faceheight = 30
 
-[http://arc-team-open-research.blogspot.com/feeds/posts/default]
+[https://arc-team-open-research.blogspot.com/feeds/posts/default]
 name = ArcheOS
 face = deriv/ArcheOS
 facewidth = 80
@@ -232,7 +232,7 @@ face = deriv/Grml
 facewidth = 100
 faceheight = 47
 
-[http://bugs.huayragnulinux.com.ar/projects/huayra-gnu-linux/news.atom]
+[https://bugs-huayra.conectarigualdad.gob.ar/projects/huayra-gnu-linux/news.atom]
 name = Huayra GNU/Linux developers
 face = deriv/Huayra
 facewidth = 100
@@ -316,7 +316,7 @@ face = deriv/Qubes
 facewidth = 100
 faceheight = 100
 
-[http://www.supergrubdisk.org/feed/]
+[https://www.supergrubdisk.org/feed/]
 name = rescatux
 face = deriv/Rescatux
 facewidth = 100
@@ -374,7 +374,7 @@ face = deriv/TurnKeyLinux
 facewidth = 90
 faceheight = 92
 
-[http://fridge.ubuntu.com/feed/]
+[https://fridge.ubuntu.com/feed/]
 name = Ubuntu
 face = deriv/Ubuntu
 facewidth = 100
