@@ -38,7 +38,7 @@
 # name: Your planet's name.
 name = Planet Debian Spanish
 # link: Link to the main planet page
-link = http://planet.debian.org/es/
+link = https://planet.debian.org/es/
 # language: short language code for the <html ... lang=""> tag
 language = es
 
@@ -79,7 +79,7 @@ log_level = DEBUG
 spider_threads = 15
 
 # template_files: Space-separated list of output template files
-template_files = code/templates/index.html.dj code/templates/atom.xml.dj code/templates/rss20.xml.dj code/templates/rss10.xml.dj code/templates/opml.xml.dj code/templates/foafroll.xml.dj
+template_files = git/debian/templates/index.html.dj git/debian/templates/atom.xml.dj git/debian/templates/rss20.xml.dj git/debian/templates/rss10.xml.dj git/debian/templates/opml.xml.dj git/debian/templates/foafroll.xml.dj
 
 # The following provide defaults for each template:
 # items_per_page: How many items to put on each page
@@ -97,7 +97,7 @@ encoding = utf-8
 filters = remove-trackers-and-ads.plugin
 filter_dir = code/filters
 
-[code/templates/index.html.dj]
+[git/debian/templates/index.html.dj]
 date_format = %I:%M%P
 
 

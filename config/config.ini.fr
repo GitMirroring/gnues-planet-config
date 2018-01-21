@@ -38,7 +38,7 @@
 # name: Your planet's name
 # link: Link to the main page
 name = Planet Debian French
-link = http://planet.debian.org/fr/
+link = https://planet.debian.org/fr/
 # language: short language code for the <html ... lang=""> tag
 language = fr
 
@@ -79,7 +79,7 @@ log_level = DEBUG
 spider_threads = 15
 
 # template_files: Space-separated list of output template files
-template_files = code/templates/index.html.dj code/templates/atom.xml.dj code/templates/rss20.xml.dj code/templates/rss10.xml.dj code/templates/opml.xml.dj code/templates/foafroll.xml.dj
+template_files = git/debian/templates/index.html.dj git/debian/templates/atom.xml.dj git/debian/templates/rss20.xml.dj git/debian/templates/rss10.xml.dj git/debian/templates/opml.xml.dj git/debian/templates/foafroll.xml.dj
 
 # The following provide defaults for each template:
 # items_per_page: How many items to put on each page
@@ -97,7 +97,7 @@ encoding = utf-8
 filters = remove-trackers-and-ads.plugin
 filter_dir = code/filters
 
-[code/templates/index.html.dj]
+[git/debian/templates/index.html.dj]
 date_format = %I:%M%P
 
 # Options placed in the [DEFAULT] section provide defaults for the feed
