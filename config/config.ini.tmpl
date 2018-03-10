@@ -1,83 +1,33 @@
-# Planet configuration file 
-
-# The following rules apply for a new language planet:
-#
-# * The feeds contain the same content as one would put on planet.debian.org,
-#   ie. mostly Debian related / from people involved in Debian
-#
-# * The feeds provide an own category with only the language for this planet.
-#
-# * At least 10 feeds have to be there before a new language gets added.
-#
-# * Language planets will appear as planet.debian.org/$LANGUAGE,
-#   where $LANGUAGE will be the two-letter code for it.
-
-
-# Little documentation for multi-language planet:
-
-# In the following, above "Do not change", replace $LANGUAGE with the
-# name of your language, $2LETTERCODE with the 2 letter iso code.
-# For example, a german planet would use Deutsch and DE.
-# Feel free to edit the other values as shown.
-# Please do not touch the config values below "Do not change", just
-# skip to the feed list.
-
-# When you are done, send this file to planet@debian.org and ask for the
-# addition of the new language planet. Do NOT just commit it, it won't get
-# picked up by the scripts.
-
-# After the new language is activated, feel free to edit this file following
-# the normal rules for all planet config.ini files.
-
-# Hint: You can use hackergotchis the same way as on main planet. But it is
-# *one* central storage for hackergotchis, not one per different language.
-
+# Planet configuration file
 
 # Every planet needs a [Planet] section
 [Planet]
 # name: Your planet's name.
-name = Planet Debian $LANGUAGE
 # link: Link to the main planet page
-link = https://planet.debian.org/$2LETTERCODE/
 # language: short language code for the <html ... lang=""> tag
+name = Planet GNU
+link = https://planet.gnu.org/
 language = en
 
 # output_dir: Directory to place output files. Add your 2letter Language code
-output_dir = www/$2LETTERCODE
 # date_format: strftime format for the default 'date' template variable
-date_format = %d %B, %Y %I:%M%p
 # new_date_format: strftime format for the 'new_date' template variable
-new_date_format = %B %d, %Y
 # cache_directory: Where cached feeds are stored. Add your 2letter Language code
-cache_directory = cache/$2LETTERCODE
+output_dir = www
+date_format = %d %B, %Y %I:%M%p
+new_date_format = %B %d, %Y
+cache_directory = cache/main
 
-# Translate the following to your language. Do not change the names, just the
-# text after the =
-syndicationtext = A complete feed is available in any of your favourite syndication formats linked by the buttons below.
-searchtext = Search
-lastupdatetext = Last updated:
-utctext = All times are UTC.
-contacttext = Contact:
-hiddenfeedstext = Hidden Feeds
-hiddenfeedstext2 = You currently have hidden entries.
-showalltext = Show all
-subscriptionstext = Subscriptions
-feedtext = feed
-otherplanettext = Planetarium
+owner_name = GNU webmasters admins
+owner_email = planet@gnu.org
 
-
-# Do not change config values below here, just skip to the feeds
-# Do not change config values below here, just skip to the feeds
-owner_name = Debian Planet Maintainers
-owner_email = planet@debian.org
-
-# Currently no search for Language planets
-search = false
+#search = true
 # new_feed_items: Number of items to take from new feeds
 # log_level: One of DEBUG, INFO, WARNING, ERROR or CRITICAL
-new_feed_items = 1
+new_feed_items = 5
 log_level = DEBUG
 spider_threads = 15
+#spider_threads = 1
 
 # template_files: Space-separated list of output template files
 template_files = git/debian/templates/index.html.dj git/debian/templates/atom.xml.dj git/debian/templates/rss20.xml.dj git/debian/templates/rss10.xml.dj git/debian/templates/opml.xml.dj git/debian/templates/foafroll.xml.dj
@@ -96,7 +46,10 @@ encoding = utf-8
 # locale = C
 
 filters = remove-trackers-and-ads.plugin
-filter_dir = code/filters
+filter_directories = code/filters
+
+[git/debian/templates/index.html.tmpl]
+date_format = %I:%M%P
 
 [git/debian/templates/index.html.dj]
 date_format = %I:%M%P
@@ -115,12 +68,194 @@ future_dates = ignore_date
 
 
 ############################## FEEDS ##############################
-#
-# ADD YOURSELF IN ALPHABETICAL ORDER BELOW
-#
 ###################################################################
 
-# The URL of the feed goes in the []s.
-# name = Your name
-# face = filename of your hackergotchi in heads (or leave out entirely)
-# facewidth/faceheight = size of your hackergotchi, if not default
+
+#### GNUplanet RSS Feeds
+
+# self-hosted on chapters.gnu.org, all broken, not imported
+
+
+### GNU Hackers
+
+[https://sigquit.wordpress.com/category/planets/gnu-planet/feed/]
+name = Aleksander Morgado
+homepage = http://sigquit.wordpress.com/
+category = GNU Hackers
+
+[http://wingolog.org/feed/atom]
+name = Andy Wingo
+homepage = http://wingolog.org/
+category = GNU Hackers
+
+[http://dustycloud.org/blog/index.xml]
+name = Christopher Allan Webber
+homepage = http://dustycloud.org/
+category = GNU Hackers
+
+[https://gbenson.net/?feed=rss2]
+name = Gary Benson
+homepage = https://gbenson.net/
+category = GNU Hackers
+
+[https://gnutopics.wordpress.com/feed/]
+name = German Arias
+homepage = https://gnutopics.wordpress.com/
+category = GNU Hackers
+
+[http://heronsperch.blogspot.com/feeds/posts/default]
+name = Greg Casamento
+homepage = http://heronsperch.blogspot.com/
+category = GNU Hackers
+
+[https://sandklef.wordpress.com/category/software/freesoftware/feed/]
+name = Henrik Sandklef
+homepage = https://sandklef.wordpress.com/
+category = GNU Hackers
+
+[http://www.jemarch.net/weblog.xml]
+name = Jose E. Marchesi 
+homepage = http://www.jemarch.net/weblog.html
+category = GNU Hackers
+
+[http://ageinghacker.net/blog/tags/gnu/rss.xml]
+name = Luca Saiu
+homepage = http://ageinghacker.net/blog
+category = GNU Hackers
+
+[http://walfield.org/blog/hacking.rss]
+name = Neal H. Walfield
+homepage = http://walfield.org/
+category = GNU Hackers
+
+[http://nickclifton.livejournal.com/data/rss]
+name = Nick Clifton
+homepage = https://nickclifton.livejournal.com/
+category = GNU Hackers
+
+[http://palves.net/topics/gnu/feed/]
+name = Pedro Alves
+homepage = http://palves.net/
+category = GNU Hackers
+
+[http://multixden.blogspot.com/feeds/posts/default]
+name = Riccardo Mottola
+homepage = http://multixden.blogspot.com/
+category = GNU Hackers
+
+[https://rbtcollins.wordpress.com/tag/gnu,bzr,fsf,bazaar/feed/]
+name = Robert Collins
+homepage = http://rbtcollins.wordpress.com/
+category = GNU Hackers
+
+[https://robertmh.wordpress.com/feed/]
+name = Robert Millan
+homepage = https://robertmh.wordpress.com/
+category = GNU Hackers
+
+[https://blog.josefsson.org/tag/gnu/feed/]
+name = Simon Josefsson
+homepage = https://blog.josefsson.org/
+category = GNU Hackers
+
+[http://blog.beuc.net/tags/planet_gnu/index.atom]
+name = Sylvain Beucler
+homepage = http://blog.beuc.net/
+category = GNU Hackers
+
+
+#### Other subscriptions
+
+[http://blog.bazaar.canonical.com/?feed=rss2]
+name = Bazaar Developers
+homepage = http://blog.bazaar.canonical.com/
+category = Other subscriptions
+
+[http://www.pixelbeat.org/patches/coreutils/rss2.xml]
+name = Coreutils Status Reports
+homepage = http://www.pixelbeat.org/patches/coreutils/
+category = Other subscriptions
+
+[http://static.fsf.org/fsforg/rss/blogs.xml]
+name = FSF Blogs
+homepage = http://www.fsf.org/blogs/recent-blog-posts
+category = Other subscriptions
+
+[http://static.fsf.org/fsforg/rss/events.xml]
+name = FSF Events
+homepage = http://www.fsf.org/events/aggregator
+category = Other subscriptions
+
+[http://static.fsf.org/fsforg/rss/news.xml]
+name = FSF News
+homepage = http://www.fsf.org/news/aggregator
+category = Other subscriptions
+
+[https://blogs.gnome.org//commitdigest/feed/]
+name = GNOME Commit Digest
+homepage = http://blogs.gnome.org/commitdigest/
+category = Other subscriptions
+
+[http://savannah.gnu.org/news/atom.php?group=education]
+name = GNU Education
+homepage = http://www.gnu.org/education/
+category = Other subscriptions
+
+[http://savannah.gnu.org/news/atom.php?group=ghm]
+name = GNU Hackers Meeting
+homepage = http://www.gnu.org/ghm/
+category = Other subscriptions
+
+[http://www.gnu.org/software/hurd/index.rss]
+name = GNU Hurd development blog
+homepage = http://www.gnu.org/software/hurd/index.html
+category = Other subscriptions
+
+[http://mediagoblin.org/news/index.xml]
+name = GNU MediaGoblin
+homepage = http://mediagoblin.org/
+category = Other subscriptions
+
+[https://gnuremotecontrol.wordpress.com/feed/]
+name = GNU Remotecontrol
+homepage = http://www.gnu.org/software/remotecontrol
+category = Other subscriptions
+
+[https://gnunet.org/rss.xml]
+name = GNUnet News
+homepage = https://gnunet.org/frontpage
+category = Other subscriptions
+
+[https://www.gnu.org/software/guix/news/feed.xml]
+name = GUIX Project news
+homepage = https://www.gnu.org/software/guix
+category = Other subscriptions
+
+[http://lcinexile.blogspot.com/feeds/posts/default]
+name = Lonely Cactus
+homepage = http://lcinexile.blogspot.com/
+category = Other subscriptions
+
+[http://smalltalk.gnu.org/blog/feed]
+name = Smalltalk development blog
+homepage = http://smalltalk.gnu.org/blog
+category = Other subscriptions
+
+[http://smalltalk.gnu.org/rss.xml]
+name = Smalltalk news
+homepage = http://smalltalk.gnu.org/
+category = Other subscriptions
+
+[http://trisquel.info/en/taxonomy/term/700/0/feed]
+name = Trisquel GNU/Linux
+homepage = https://trisquel.info/en/taxonomy/term/700/0
+category = Other subscriptions
+
+[http://feeds.launchpad.net/websocket4j/announcements.atom]
+name = WebSocket4J Development
+homepage = https://launchpad.net/websocket4j/+announcements
+category = Other subscriptions
+
+
+### Subscriptions from Savannah
+
