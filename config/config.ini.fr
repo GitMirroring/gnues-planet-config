@@ -155,6 +155,9 @@ face = debian-france.png
 facewidth = 70
 faceheight = 83
 
+[http://blog.odyx.org/tag/fr/feed]
+name = Didier Raboud
+
 [http://fgallaire.flext.net/?feed=rss2]
 name = Florent Gallaire
 
