@@ -202,6 +202,12 @@ face = deriv/DoudouLinux
 facewidth = 100
 faceheight = 48
 
+[https://www.elivecd.org/feed/]
+name = Elive
+face = deriv/Elive
+facewidth = 100
+faceheight = 100
+
 [http://emmabuntus.sourceforge.net/blog/feed/]
 name = Emmabuntüs Debian Edition
 face = deriv/EmmabuntusDE
