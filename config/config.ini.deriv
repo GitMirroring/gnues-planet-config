@@ -208,7 +208,7 @@ face = deriv/Elive
 facewidth = 100
 faceheight = 100
 
-[http://emmabuntus.sourceforge.net/blog/feed/]
+[https://emmabuntus.sourceforge.io/blog/feed/]
 name = Emmabuntüs Debian Edition
 face = deriv/EmmabuntusDE
 facewidth = 100
@@ -226,17 +226,23 @@ face = deriv/GreenboneOS
 facewidth = 71
 faceheight = 100
 
+[http://planet.grml.org/rss20.xml]
+name = Grml developers
+face = deriv/Grml
+facewidth = 100
+faceheight = 47
+
 [https://blog.grml.org/feeds/index.rss2]
 name = Grml
 face = deriv/Grml
 facewidth = 100
 faceheight = 47
 
-[http://planet.grml.org/rss20.xml]
-name = Grml developers
-face = deriv/Grml
+[https://www.hamaralinux.org/feed/]
+name = Hamara Linux
+face = deriv/Hamara_Linux
 facewidth = 100
-faceheight = 47
+faceheight = 100
 
 [https://bugs-huayra.conectarigualdad.gob.ar/projects/huayra-gnu-linux/news.atom]
 name = Huayra GNU/Linux developers
@@ -258,9 +264,15 @@ faceheight = 100
 
 [http://blog.linuxmint.com/?feed=rss2]
 name = LMDE
+face = deriv/LMDE
+facewidth = 100
+faceheight = 29
 
-[https://www.it-muenchen-blog.de/index.php/feed/]
+[https://www.it-muenchen-blog.de/feed/]
 name = LiMux
+face = deriv/LiMux
+facewidth = 100
+faceheight = 35
 
 [http://lihuen.linti.unlp.edu.ar/index.php?title=Noticias&action=feed&feed=rss]
 name = Lihuen
@@ -274,6 +286,12 @@ face = deriv/Maemo
 facewidth = 100
 faceheight = 23
 
+[https://blog.fossasia.org/feed/]
+name = Meilix
+face = deriv/Meilix
+facewidth = 100
+faceheight = 100
+
 [https://www.netrunner.com/feed/]
 name = Netrunner
 face = deriv/Netrunner
@@ -286,7 +304,7 @@ face = deriv/OSMC
 facewidth = 100
 faceheight = 100
 
-[http://www.pardus.org.tr/feed/]
+[https://www.pardus.org.tr/feed/]
 name = Pardus
 face = deriv/Pardus
 facewidth = 100
@@ -295,8 +313,8 @@ faceheight = 40
 [https://blog.parrotsec.org/feed/]
 name = Parrot Security
 face = deriv/ParrotSecurity
-facewidth = 90
-faceheight = 79
+facewidth = 100
+faceheight = 94
 
 [http://forum.proxmox.com/external.php?type=RSS2&forumids=7]
 name = Proxmox VE
@@ -339,17 +357,23 @@ face = deriv/SalentOS
 facewidth = 100
 faceheight = 100
 
-[http://www.debian-srbija.iz.rs/feeds/posts/default/-/serbian]
+[https://www.debian-srbija.iz.rs/feeds/posts/default/-/septor/]
+name = Septor
+face = deriv/Septor
+facewidth = 100
+faceheight = 23
+
+[https://www.debian-srbija.iz.rs/feeds/posts/default/-/serbian]
 name = Serbian GNU/Linux
 face = deriv/SerbianLinux
 facewidth = 100
 faceheight = 23
 
-[https://solydxk.com/feed/]
+[https://solydxk.com/news/aggregator/RSS]
 name = SolydXK
 face = deriv/SolydXK
 facewidth = 100
-faceheight = 54
+faceheight = 100
 
 [https://sparkylinux.org/feed/]
 name = SparkyLinux
@@ -362,12 +386,6 @@ name = Tails
 face = deriv/Tails
 facewidth = 100
 faceheight = 100
-
-[http://planet.tanglu.org/atom.xml]
-name = Tanglu developers
-face = deriv/Tanglu
-facewidth = 100
-faceheight = 33
 
 [http://torios.top/feed/]
 face = deriv/ToriOS
@@ -398,13 +416,7 @@ face = deriv/UniventionCorporateServer
 facewidth = 100
 faceheight = 24
 
-[http://www.punknix.com/node/feed]
-name = Voyage Linux developers
-face = deriv/VoyageLinux
-facewidth = 100
-faceheight = 31
-
-[http://blog.vyos.net/posts.atom]
+[https://blog.vyos.io/rss.xml]
 name = VyOS
 face = deriv/VyOS
 facewidth = 100
@@ -422,17 +434,11 @@ face = deriv/Webconverger
 facewidth = 100
 faceheight = 11
 
-[https://www.whonix.org/blog/feed]
+[http://forums.whonix.org/posts.rss]
 name = Whonix
 face = deriv/Whonix
 facewidth = 100
-faceheight = 97
-
-[https://anonymousoperatingsystem.wordpress.com/feed/]
-name = Whonix developers
-face = deriv/Whonix
-facewidth = 100
-faceheight = 97
+faceheight = 28
 
 [http://www.zevenos.com/feed]
 name = Neptune
