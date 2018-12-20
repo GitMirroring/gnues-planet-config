@@ -262,7 +262,7 @@ face = deriv/Knoppix
 facewidth = 95
 faceheight = 100
 
-[http://blog.linuxmint.com/?feed=rss2]
+[https://blog.linuxmint.com/?feed=rss2]
 name = LMDE
 face = deriv/LMDE
 facewidth = 100
