@@ -286,7 +286,7 @@ face = deriv/Maemo
 facewidth = 100
 faceheight = 23
 
-[https://blog.fossasia.org/feed/]
+[https://blog.fossasia.org/tag/meilix/feed/]
 name = Meilix
 face = deriv/Meilix
 facewidth = 100
@@ -434,7 +434,7 @@ face = deriv/Webconverger
 facewidth = 100
 faceheight = 11
 
-[http://forums.whonix.org/posts.rss]
+[https://forums.whonix.org/c/news.rss]
 name = Whonix
 face = deriv/Whonix
 facewidth = 100
