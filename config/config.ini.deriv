@@ -226,14 +226,14 @@ face = deriv/GreenboneOS
 facewidth = 71
 faceheight = 100
 
-[http://planet.grml.org/rss20.xml]
-name = Grml developers
+[https://blog.grml.org/feeds/index.rss2]
+name = Grml
 face = deriv/Grml
 facewidth = 100
 faceheight = 47
 
-[https://blog.grml.org/feeds/index.rss2]
-name = Grml
+[http://planet.grml.org/rss20.xml]
+name = Grml developers
 face = deriv/Grml
 facewidth = 100
 faceheight = 47
