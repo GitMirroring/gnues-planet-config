@@ -310,7 +310,7 @@ face = deriv/Pardus
 facewidth = 100
 faceheight = 40
 
-[https://blog.parrotsec.org/feed/]
+[https://www.parrotsec.org/blog/feed.xml]
 name = Parrot Security
 face = deriv/ParrotSecurity
 facewidth = 100
