@@ -168,6 +168,9 @@ faceheight = 23
 
 [https://www.bunsenlabs.org/feed/news/atom]
 name = BunsenLabs Linux
+face = deriv/BunsenLabs
+facewidth = 100
+faceheight = 21
 
 [https://sourceforge.net/p/clonezilla/news/feed.rss]
 name = Clonezilla live
@@ -183,6 +186,9 @@ faceheight = 37
 
 [https://cumulusnetworks.com/blog/feed/]
 name = Cumulus Linux
+face = deriv/CumulusLinux
+facewidth = 100
+faceheight = 23
 
 [http://cyborg.ztrela.com/feed/]
 name = Cyborg Linux
@@ -248,7 +254,7 @@ faceheight = 100
 name = Huayra GNU/Linux developers
 face = deriv/Huayra
 facewidth = 100
-faceheight = 54
+faceheight = 46
 
 [https://www.kali.org/feed/]
 name = Kali Linux
@@ -326,7 +332,7 @@ faceheight = 15
 name = Purism PureOS
 face = deriv/Purism
 facewidth = 100
-faceheight = 21
+faceheight = 20
 
 [https://qlustar.com/rss.xml]
 name = Qlustar
@@ -432,13 +438,13 @@ faceheight = 25
 name = Webconverger
 face = deriv/Webconverger
 facewidth = 100
-faceheight = 11
+faceheight = 18
 
 [https://forums.whonix.org/c/news.rss]
 name = Whonix
 face = deriv/Whonix
 facewidth = 100
-faceheight = 28
+faceheight = 100
 
 [http://www.zevenos.com/feed]
 name = Neptune
