@@ -160,6 +160,12 @@ face = deriv/BCCD
 facewidth = 100
 faceheight = 49
 
+[https://blackweb-security.org/feed/]
+name = Black|Web
+face = deriv/BlackWeb
+facewidth = 100
+faceheight = 100
+
 [http://serambi.blankonlinux.or.id/atom.xml]
 name = Blankon developers
 face = deriv/BlankOn
